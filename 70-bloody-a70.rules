@@ -1,0 +1,3 @@
+# Bloody A70 (09da:35dd) vendor HID interface: let the active local session
+# open its hidraw node so bloody-a70 can send feature reports without root.
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="09da", ATTRS{idProduct}=="35dd", TAG+="uaccess"
